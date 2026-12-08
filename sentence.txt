@@ -1,0 +1,1 @@
+Never mark a task complete until the project's full test suite passes in a fresh run; if anything fails, paste the failing output verbatim and fix it first.
